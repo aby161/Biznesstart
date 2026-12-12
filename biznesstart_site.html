@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="БизнесСтарт — рекламные материалы для малого бизнеса: плакаты, прайс-листы, карточки товаров и баннеры.">
+<title>БизнесСтарт — реклама для вашего бизнеса</title>
+<style>
+:root{--bg:#f5f7fb;--ink:#172033;--muted:#647089;--blue:#2457e6;--cyan:#16b8c8;--card:#fff;--line:#e7ebf3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:22px;letter-spacing:-.7px}.brand span{color:var(--blue)}
+nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:13px 19px;background:var(--blue);color:white;font-weight:750;cursor:pointer;box-shadow:0 8px 22px #2457e626}.btn:hover{filter:brightness(.95)}.btn.light{background:#fff;color:var(--blue);box-shadow:none}
+.hero{padding:76px 0 64px;background:radial-gradient(circle at 85% 20%,#d9f7fa 0,transparent 30%),linear-gradient(135deg,#eef2ff,#f8fbff)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:44px}.eyebrow{display:inline-block;background:#e3eaff;color:var(--blue);padding:7px 12px;border-radius:30px;font-weight:750;font-size:12px;letter-spacing:.4px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-2.4px;margin:18px 0}.hero p{font-size:18px;color:var(--muted);max-width:570px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.preview{background:#fff;border:1px solid #e6ebf5;border-radius:24px;padding:22px;box-shadow:0 24px 70px #253b7018;transform:rotate(1deg)}
+.preview-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:18px}.poster{border-radius:17px;padding:28px 24px;min-height:260px;color:white;background:linear-gradient(135deg,#1b2d64,#2768ef);display:flex;flex-direction:column;justify-content:space-between}.poster small{letter-spacing:2px;font-weight:800}.poster strong{font-size:35px;line-height:1.05;max-width:300px}.poster span{font-size:13px;opacity:.85}
+section{padding:66px 0}.section-head{max-width:650px;margin-bottom:28px}.section-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1.2px;line-height:1.12;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 25px #1c31500a}.icon{width:46px;height:46px;border-radius:13px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:15px}.card h3{margin:0 0 7px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.price{font-weight:850;font-size:21px;margin:17px 0 14px}.card .btn{width:100%;padding:11px}
+.note{color:var(--muted);font-size:13px;margin-top:16px}
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sample{border-radius:18px;min-height:190px;padding:20px;color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.sample:nth-child(1){background:linear-gradient(145deg,#fc7b37,#d83f6b)}.sample:nth-child(2){background:linear-gradient(145deg,#142b50,#3278bb)}.sample:nth-child(3){background:linear-gradient(145deg,#1c9b86,#1b5d71)}.sample b{font-size:24px;line-height:1.05;max-width:220px}.sample small{opacity:.85;letter-spacing:1px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step-num{font-size:13px;color:var(--blue);font-weight:850}.step h3{margin:7px 0}.step p{color:var(--muted);font-size:14px;margin:0}
+.cta{background:#172b5c;color:#fff;border-radius:24px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{font-size:32px;line-height:1.1;margin:0 0 8px}.cta p{color:#d5def5;margin:0}
+footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:800px){nav{display:none}.hero{padding:52px 0}.hero-grid{grid-template-columns:1fr;gap:28px}.preview{max-width:500px}.grid{grid-template-columns:repeat(2,1fr)}.samples,.steps{grid-template-columns:1fr 1fr}.cta{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.grid,.samples,.steps{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}section{padding:48px 0}.cta{padding:27px}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">Бизнес<span>Старт</span></a>
+  <nav><a href="#services">Услуги</a><a href="#works">Примеры</a><a href="#how">Как заказать</a></nav>
+  <a class="btn" href="#order">Заказать</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><span class="eyebrow">Реклама для малого бизнеса</span>
+    <h1>Помогаем вашему бизнесу выглядеть ярко</h1>
+    <p>Создаём рекламные плакаты, прайс-листы, карточки товаров и баннеры — понятно, аккуратно и с учётом вашей задачи.</p>
+    <div class="actions"><a class="btn" href="#order">Обсудить заказ в WhatsApp</a><a class="btn light" href="#services">Посмотреть услуги</a></div>
+  </div>
+  <div class="preview"><div class="preview-top"><b>БИЗНЕССТАРТ / ДИЗАЙН</b><span>01 — 03</span></div><div class="poster"><small>ВАШ БИЗНЕС</small><strong>Реклама, которую замечают</strong><span>Плакаты • Прайсы • Карточки товаров</span></div></div>
+</div></section>
+<section id="services"><div class="wrap">
+  <div class="section-head"><h2>Что мы можем оформить</h2><p>Выберите услугу — расскажите, что нужно, и мы обсудим детали перед началом работы.</p></div>
+  <div class="grid">
+    <article class="card"><div class="icon">📣</div><h3>Рекламный плакат</h3><p>Для магазина, салона, кафе или услуги. Подготовим макет для публикации или печати.</p><div class="price">от 5 000 ₸</div><a class="btn" href="#order" data-service="Рекламный плакат">Заказать</a></article>
+    <article class="card"><div class="icon">🛍️</div><h3>Карточка товара</h3><p>Аккуратная рекламная подача товара для социальных сетей и онлайн-каталогов.</p><div class="price">от 3 000 ₸</div><a class="btn" href="#order" data-service="Карточка товара">Заказать</a></article>
+    <article class="card"><div class="icon">📋</div><h3>Прайс-лист</h3><p>Удобный и понятный список ваших услуг и цен в едином стиле.</p><div class="price">от 3 000 ₸</div><a class="btn" href="#order" data-service="Прайс-лист">Заказать</a></article>
+    <article class="card"><div class="icon">📱</div><h3>Баннер для соцсетей</h3><p>Визуал для публикации, истории или рекламного объявления.</p><div class="price">от 3 000 ₸</div><a class="btn" href="#order" data-service="Баннер для соцсетей">Заказать</a></article>
+    <article class="card"><div class="icon">🔗</div><h3>Электронная визитка</h3><p>Контакты и информация о компании в удобном цифровом формате.</p><div class="price">от 3 000 ₸</div><a class="btn" href="#order" data-service="Электронная визитка">Заказать</a></article>
+    <article class="card"><div class="icon">✨</div><h3>Комплект рекламы</h3><p>Несколько материалов в согласованном оформлении для вашего бизнеса.</p><div class="price">от 15 000 ₸</div><a class="btn" href="#order" data-service="Комплект рекламы">Заказать</a></article>
+  </div><p class="note">Цены указаны как стартовые ориентиры. Итоговая стоимость зависит от объёма и сложности задачи.</p>
+</div></section>
+<section id="works" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Примеры оформления</h2><p>Это демонстрационные концепции. Реальные работы будут добавлены с согласия клиентов.</p></div>
+  <div class="samples"><div class="sample"><small>КАФЕ / АКЦИЯ</small><b>Вкусные моменты каждый день</b><span>Плакат для заведения</span></div><div class="sample"><small>МАГАЗИН / ТОВАР</small><b>Покажите товар с лучшей стороны</b><span>Карточка товара</span></div><div class="sample"><small>УСЛУГИ / ПРАЙС</small><b>Всё понятно. Всё по делу.</b><span>Прайс-лист</span></div></div>
+</div></section>
+<section id="how"><div class="wrap">
+  <div class="section-head"><h2>Как сделать заказ</h2><p>Простой процесс — от сообщения до готового макета.</p></div>
+  <div class="steps"><div class="step"><span class="step-num">ШАГ 01</span><h3>Напишите нам</h3><p>Выберите услугу и отправьте описание задачи в WhatsApp.</p></div><div class="step"><span class="step-num">ШАГ 02</span><h3>Согласуем детали</h3><p>Уточним текст, формат, сроки и окончательную стоимость до начала работы.</p></div><div class="step"><span class="step-num">ШАГ 03</span><h3>Получите результат</h3><p>Подготовим дизайн и передадим согласованные файлы.</p></div></div>
+</div></section>
+<section id="order"><div class="wrap"><div class="cta"><div><h2>Расскажите, что нужно вашему бизнесу</h2><p>Нажмите кнопку — откроется WhatsApp с готовым сообщением.</p></div><a class="btn light" id="whatsapp-main" href="#" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+<p class="note">Перед публикацией замените номер WhatsApp в коде сайта на свой номер в международном формате, например 77011234567 — без плюса, пробелов и скобок.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> БизнесСтарт. Рекламные материалы для бизнеса.</span><span>Казахстан · Работаем онлайн</span></div></footer>
+<script>
+/* ВАЖНО: замените 77011234567 на свой номер WhatsApp в формате 7XXXXXXXXXX */
+const WHATSAPP_NUMBER = "77711610101";
+function waLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
+document.getElementById("whatsapp-main").href=waLink("Здравствуйте! Хочу заказать рекламный материал на сайте БизнесСтарт.");
+document.querySelectorAll("[data-service]").forEach(btn=>btn.addEventListener("click",()=>{document.getElementById("whatsapp-main").href=waLink("Здравствуйте! Хочу заказать: "+btn.dataset.service+". Расскажите, пожалуйста, об условиях и сроках.");}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
